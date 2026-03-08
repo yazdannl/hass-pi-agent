@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "epics": [
     {
       "id": "w521kzvd",
@@ -688,7 +688,8 @@
       "closeMessage": "Implemented ha_history tool using history/history_during_period WS command. Supports relative time parsing, compressed state decompression, and per-entity result limiting.",
       "closedAt": "2026-03-08T09:34:10.047Z",
       "validations": [],
-      "linkedIssueIds": []
+      "linkedIssueIds": [],
+      "questions": []
     },
     {
       "id": "upf6zss9",
@@ -709,7 +710,8 @@
       "closeMessage": "Implemented ha_logbook tool using logbook/get_events WS command. Supports entity/device filtering, context_id tracing, and human-readable formatting.",
       "closedAt": "2026-03-08T09:34:10.048Z",
       "validations": [],
-      "linkedIssueIds": []
+      "linkedIssueIds": [],
+      "questions": []
     },
     {
       "id": "7pwzd9is",
@@ -730,7 +732,8 @@
       "closeMessage": "Implemented ha_stats tool with list (recorder/list_statistic_ids) and get (recorder/statistics_during_period) actions. Supports 6 aggregation periods and dynamic column display.",
       "closedAt": "2026-03-08T09:34:10.057Z",
       "validations": [],
-      "linkedIssueIds": []
+      "linkedIssueIds": [],
+      "questions": []
     },
     {
       "id": "w29olc6m",
@@ -756,7 +759,8 @@
       "closeMessage": "Implemented ha_events tool using subscribe_events WS command. Added wsSubscribe() to lib/ws.ts for subscription lifecycle management with timeout and max event limits.",
       "closedAt": "2026-03-08T09:34:10.058Z",
       "validations": [],
-      "linkedIssueIds": []
+      "linkedIssueIds": [],
+      "questions": []
     },
     {
       "id": "7e869jm8",
@@ -777,7 +781,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T10:29:11.380Z"
+      "closedAt": "2026-03-08T10:29:11.380Z",
+      "questions": []
     },
     {
       "id": "5h8xge77",
@@ -798,7 +803,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T10:29:23.988Z"
+      "closedAt": "2026-03-08T10:29:23.988Z",
+      "questions": []
     },
     {
       "id": "pjlzjvpe",
@@ -819,7 +825,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T10:29:23.990Z"
+      "closedAt": "2026-03-08T10:29:23.990Z",
+      "questions": []
     },
     {
       "id": "3i7vul29",
@@ -840,7 +847,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T10:29:23.999Z"
+      "closedAt": "2026-03-08T10:29:23.999Z",
+      "questions": []
     },
     {
       "id": "7tv315r4",
@@ -861,7 +869,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T10:29:24.000Z"
+      "closedAt": "2026-03-08T10:29:24.000Z",
+      "questions": []
     },
     {
       "id": "gxly5gu5",
@@ -882,7 +891,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T10:29:24.002Z"
+      "closedAt": "2026-03-08T10:29:24.002Z",
+      "questions": []
     },
     {
       "id": "vrsmgc6h",
@@ -903,7 +913,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T10:29:24.003Z"
+      "closedAt": "2026-03-08T10:29:24.003Z",
+      "questions": []
     },
     {
       "id": "mq72ge34",
@@ -923,7 +934,8 @@
         }
       ],
       "closeMessage": "Configurable provider/model working. Both add-on config defaults and per-call overrides tested.",
-      "closedAt": "2026-03-08T10:51:26.180Z"
+      "closedAt": "2026-03-08T10:51:26.180Z",
+      "questions": []
     },
     {
       "id": "7m1rnfbt",
@@ -964,7 +976,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:03:15.689Z"
+      "closedAt": "2026-03-08T12:03:15.689Z",
+      "questions": []
     },
     {
       "id": "xb0rhfra",
@@ -995,7 +1008,8 @@
         }
       ],
       "closeMessage": "ha_scripts tool fully implemented and validated with real CRUD + run + trace testing against the dev VM.",
-      "closedAt": "2026-03-08T11:56:43.444Z"
+      "closedAt": "2026-03-08T11:56:43.444Z",
+      "questions": []
     },
     {
       "id": "ba2po3cw",
@@ -1026,7 +1040,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:01:29.535Z"
+      "closedAt": "2026-03-08T12:01:29.535Z",
+      "questions": []
     },
     {
       "id": "tni8ho0w",
@@ -1057,7 +1072,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:01:59.815Z"
+      "closedAt": "2026-03-08T12:01:59.815Z",
+      "questions": []
     },
     {
       "id": "wg2momdd",
@@ -1088,7 +1104,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:02:55.611Z"
+      "closedAt": "2026-03-08T12:02:55.611Z",
+      "questions": []
     },
     {
       "id": "74kufh4t",
@@ -1113,7 +1130,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:10:23.369Z"
+      "closedAt": "2026-03-08T12:10:23.369Z",
+      "questions": []
     },
     {
       "id": "n21n10w2",
@@ -1138,7 +1156,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:10:23.371Z"
+      "closedAt": "2026-03-08T12:10:23.371Z",
+      "questions": []
     },
     {
       "id": "835i49ct",
@@ -1163,7 +1182,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:10:23.379Z"
+      "closedAt": "2026-03-08T12:10:23.379Z",
+      "questions": []
     },
     {
       "id": "9eh9qg6m",
@@ -1188,7 +1208,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:10:23.382Z"
+      "closedAt": "2026-03-08T12:10:23.382Z",
+      "questions": []
     },
     {
       "id": "jwk77kwb",
@@ -1213,7 +1234,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:10:23.384Z"
+      "closedAt": "2026-03-08T12:10:23.384Z",
+      "questions": []
     },
     {
       "id": "zy54vwow",
@@ -1238,7 +1260,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:12:39.981Z"
+      "closedAt": "2026-03-08T12:12:39.981Z",
+      "questions": []
     },
     {
       "id": "3pq1duku",
@@ -1263,7 +1286,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:12:39.983Z"
+      "closedAt": "2026-03-08T12:12:39.983Z",
+      "questions": []
     },
     {
       "id": "wcqwchrg",
@@ -1288,7 +1312,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:12:39.991Z"
+      "closedAt": "2026-03-08T12:12:39.991Z",
+      "questions": []
     },
     {
       "id": "auece81i",
@@ -1313,7 +1338,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:12:39.992Z"
+      "closedAt": "2026-03-08T12:12:39.992Z",
+      "questions": []
     },
     {
       "id": "5asmu7qs",
@@ -1334,7 +1360,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:10:23.385Z"
+      "closedAt": "2026-03-08T12:10:23.385Z",
+      "questions": []
     },
     {
       "id": "0soohn0z",
@@ -1355,7 +1382,8 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T12:12:39.994Z"
+      "closedAt": "2026-03-08T12:12:39.994Z",
+      "questions": []
     },
     {
       "id": "nnw9sjxo",
@@ -1385,14 +1413,15 @@
           "met": true
         }
       ],
-      "closedAt": "2026-03-08T14:40:27.608Z"
+      "closedAt": "2026-03-08T14:40:27.608Z",
+      "questions": []
     },
     {
       "id": "ezvjipus",
       "type": "feature",
       "title": "Addon-side context gathering with visible startup status",
       "description": "Move HA context gathering from the Pi extension into the addon's background service, refreshed at startup and hourly. The extension reads the pre-built snapshot from a `/context` endpoint and injects it with `view: true` so the user sees a nicely formatted Home Assistant status overview when Pi starts. Context is limited to stable structural data only (system info, domain counts, areas, add-ons) — no transient state.\n\n**Key changes:**\n- `addon/rootfs/opt/pi-agent-service/server.js` — gather structural context at startup + hourly, serve via `GET /context`\n- `.pi/extensions/home-assistant/lib/context.ts` — fetch from addon, fallback to current logic for dev\n- Extension `index.ts` — inject context message with `view: true` and clean formatting\n- Format output for terminal readability (clean headers, aligned info, minimal noise)\n\n**Context content (structural only):**\n- System info (HA version, OS, arch, hostname, board)\n- Entity domain counts (not individual entities/states)\n- Installed add-ons list\n- Areas/floors\n- Filesystem paths & usage notes\n- Guidelines/important notes\n\n**Excluded (transient):**\n- Individual entity states\n- Time-sensitive data\n- Anything that changes minute-to-minute",
-      "status": "in-progress",
+      "status": "closed",
       "linkedIssueIds": [],
       "research": [
         {
@@ -1402,7 +1431,116 @@
         }
       ],
       "createdAt": "2026-03-08T15:46:16.653Z",
-      "updatedAt": "2026-03-08T15:50:08.972Z"
+      "updatedAt": "2026-03-08T16:36:18.710Z",
+      "closeMessage": "Implemented in PR #7 and #12. Startup status visible via sendMessage, addon server.js has context endpoint, mock fallback for dev mode.",
+      "validations": [
+        {
+          "criterion": "Move HA context gathering from the Pi extension into the addon's background service, refreshed at startup and hourly. The extension reads the pre-built snapshot from a `/context` endpoint and injects it with `view: true` so the user sees a nicely formatted Home Assistant status overview when Pi starts. Context is limited to stable structural data only (system info, domain counts, areas, add-ons) — no transient state.\n\n**Key changes:**\n- `addon/rootfs/opt/pi-agent-service/server.js` — gather structural context at startup + hourly, serve via `GET /context`\n- `.pi/extensions/home-assistant/lib/context.ts` — fetch from addon, fallback to current logic for dev\n- Extension `index.ts` — inject context message with `view: true` and clean formatting\n- Format output for terminal readability (clean headers, aligned info, minimal noise)\n\n**Context content (structural only):**\n- System info (HA version, OS, arch, hostname, board)\n- Entity domain counts (not individual entities/states)\n- Installed add-ons list\n- Areas/floors\n- Filesystem paths & usage notes\n- Guidelines/important notes\n\n**Excluded (transient):**\n- Individual entity states\n- Time-sensitive data\n- Anything that changes minute-to-minute",
+          "evidence": "PR #7 merged (v0.7.0), PR #12 merged (v0.8.0). Context gathering in server.js, visible startup message confirmed working.",
+          "met": true
+        }
+      ],
+      "closedAt": "2026-03-08T16:36:18.710Z",
+      "questions": []
+    },
+    {
+      "id": "qv7xpxrg",
+      "type": "bug",
+      "title": "Destructive operations lack programmatic confirmation gate",
+      "description": "Delete/remove actions execute immediately without requiring explicit confirmation. The system prompt instructs the LLM to confirm, but it can proceed in the same turn without waiting for user input.\n\n**Fix:** Add a `confirm: true` parameter to all destructive tool actions. When omitted/false, return a preview of what would be deleted. When `true`, execute the deletion.\n\n**Affected tools:** ha_entities (remove), ha_automations (delete), ha_helpers (remove), ha_scenes (delete), ha_scripts (delete), ha_labels (delete), ha_areas (delete-area, delete-floor), ha_dashboards (delete, remove-view, remove-card), ha_zones (delete), ha_people (delete), ha_tags (delete).",
+      "status": "closed",
+      "linkedIssueIds": [],
+      "research": [],
+      "createdAt": "2026-03-08T16:36:02.241Z",
+      "updatedAt": "2026-03-08T16:46:10.182Z",
+      "autoValidation": {
+        "type": "agent",
+        "strategy": "Grep all destructive actions in tool files to verify confirm parameter exists and is checked before execution"
+      },
+      "closeMessage": "All 16 destructive tools now require `confirm: true` parameter. Without it, they return a preview message. PR #15 merged.",
+      "validations": [
+        {
+          "criterion": "Delete/remove actions execute immediately without requiring explicit confirmation. The system prompt instructs the LLM to confirm, but it can proceed in the same turn without waiting for user input.\n\n**Fix:** Add a `confirm: true` parameter to all destructive tool actions. When omitted/false, return a preview of what would be deleted. When `true`, execute the deletion.\n\n**Affected tools:** ha_entities (remove), ha_automations (delete), ha_helpers (remove), ha_scenes (delete), ha_scripts (delete), ha_labels (delete), ha_areas (delete-area, delete-floor), ha_dashboards (delete, remove-view, remove-card), ha_zones (delete), ha_people (delete), ha_tags (delete).",
+          "evidence": "Validated via grep: 18 files have confirm gates (if (!confirm) / if (!params.confirm)), 16 tool schemas include confirm: Type.Optional(Type.Boolean). All destructive actions covered: ha_entities, ha_automations, ha_helpers, ha_scenes, ha_scripts, ha_labels, ha_areas, ha_dashboards (+ views.ts, cards.ts), ha_zones, ha_people, ha_tags, ha_blueprints, ha_categories, ha_integrations, ha_backups, ha_addons.",
+          "met": true
+        }
+      ],
+      "closedAt": "2026-03-08T16:46:10.181Z",
+      "questions": []
+    },
+    {
+      "id": "k4ww3xmm",
+      "type": "feature",
+      "title": "User-defined policies stored in Home Assistant config",
+      "description": "Allow users to define policies (naming conventions, organization preferences, etc.) that the AI follows when managing their Home Assistant. Policies are stored in `/homeassistant/pi-agent/policies.yaml`, loaded at startup, and injected into the system prompt.\n\n## Behavior\n\n### First-run detection\nWhen no policies file exists, the AI **proactively suggests** running `/setup` at session start (via `session_start` event message). This is a gentle suggestion, not blocking — the user can ignore it.\n\n### `/setup` wizard (via `ha_policies` tool `init` action)\nInteractive interview that proposes best-practice defaults based on HA community conventions. The wizard:\n\n1. **Scans existing entities** to detect current naming patterns (location-first vs device-first, separators, etc.)\n2. **Asks targeted questions** with smart defaults:\n   - Entity ID pattern: `domain.location_device` vs `domain.device_location` (default: location-first)\n   - Friendly name pattern: `[Area] [Device]` or `[Device] [Area]`\n   - Area/floor structure preference\n   - Label strategy (suggest common categories: energy, security, monitored)\n   - Automation naming: `[Location]: [Action]` prefix convention\n   - Voice assistant optimization (yes/no)\n3. **Shows proposed policies** for confirmation before saving\n4. Saves to `/homeassistant/pi-agent/policies.yaml`\n\n### Policy storage\n- Path: `/homeassistant/pi-agent/policies.yaml` (inside HA config dir, survives backups/restores)\n- Human-readable and user-editable\n- Loaded once at startup, injected into system prompt via `before_agent_start`\n\n### `ha_policies` tool actions\n- `list` — show all current policies\n- `get` — get a specific policy category\n- `set` — set/update a policy\n- `remove` — remove a policy\n- `init` — run the setup wizard (interactive)\n- `check` — validate current entities against policies, report violations\n\n## Key files\n- New: `tools/ha-policies.ts` — tool registration and dispatch\n- New: `lib/policies.ts` — load/save/validate policies, pattern detection\n- Modified: `index.ts` — load policies at startup, inject into system prompt, first-run suggestion",
+      "status": "closed",
+      "linkedIssueIds": [
+        "ekb99xsp"
+      ],
+      "research": [
+        {
+          "type": "reference",
+          "content": "## Home Assistant Naming Convention Best Practices (Research Summary)\n\n### Entity ID Naming\n- **Pattern:** `domain.location_device` or `domain.device_location` — community split on location-first vs device-first\n- **Rules:** lowercase, numbers, underscores only. No special chars, no leading/trailing underscores\n- **Avoid brand names** in entity_ids — device replacement requires updating all references\n- **Repurposable devices** (smart plugs): use generic IDs, let friendly name carry the purpose\n- **External integrations** (InfluxDB, Node-RED) rely on entity_ids, not friendly names or areas\n\n### Friendly Names\n- Optimized for **voice assistants** and UI readability\n- Pattern: `[Area] [Device] [Qualifier]` — e.g., \"Kitchen Bench Light\", \"Bedroom TV\"\n- Should match natural language residents use\n\n### Area Organization\n- Areas = physical locations, assigned to floors\n- Entities targeted by area in automations and voice commands\n- Best practice: every device gets an area assignment\n\n### Labels\n- Cross-cutting metadata (not location): \"high_power\", \"monitored\", \"legacy\"\n- Avoid replicating location/type info already in areas/domains\n- Good for: energy monitoring groups, maintenance flags, functional categories\n\n### Automation Naming\n- Pattern: `[Location/Category]: [Description]` — e.g., \"Kitchen: Turn off lights after 30min\"\n- Package-based prefixing for YAML users\n- Categories and labels now supplement name-based organization\n\n### Key Wizard Questions to Ask\n1. **Location-first or device-first** entity_ids? (`light.kitchen_ceiling` vs `light.ceiling_kitchen`)\n2. **Friendly name pattern** — include area? Include device type?\n3. **Area structure** — flat or hierarchical with floors?\n4. **Label strategy** — what cross-cutting categories to use?\n5. **Automation naming** — prefix with location/category?\n6. **Voice assistant usage** — optimize names for Assist/Alexa/Google?\n7. **Separator style** — underscores only (entity_ids) but spaces vs colons in friendly names?",
+          "addedAt": "2026-03-08T18:31:22.528Z"
+        },
+        {
+          "type": "reference",
+          "content": "## Multi-Metric Device Naming (power/energy/voltage/_2 problem)\n\n### The Problem\nWhen a device exposes multiple sensors (power, energy, voltage, current), HA auto-generates entity IDs like:\n- `sensor.smart_plug_power`, `sensor.smart_plug_power_2`, `sensor.smart_plug_power_3`\n- Or worse: `sensor.power`, `sensor.power_2`, `sensor.power_3`\n\nThe `_2`/`_3` suffixes are meaningless — you can't tell which is which without checking each one.\n\n### Best Practice: Device-First Naming\n**Rename the device first** — HA auto-generates entity IDs from the device name:\n- Device: \"Kitchen Fridge Plug\" → entities become `sensor.kitchen_fridge_plug_power`, `sensor.kitchen_fridge_plug_energy`, etc.\n\n### Recommended Pattern\n`sensor.[location]_[device]_[metric]`\n\n| Metric | Example |\n|--------|---------|\n| Power (W) | `sensor.kitchen_fridge_power` |\n| Energy (kWh) | `sensor.kitchen_fridge_energy` |\n| Voltage (V) | `sensor.kitchen_fridge_voltage` |\n| Current (A) | `sensor.kitchen_fridge_current` |\n\n### Multiple Similar Devices in Same Location\nPrefer **purpose-based** names over numbered suffixes:\n- ✅ `sensor.office_monitor_power`, `sensor.office_printer_power`\n- ⚠️ `sensor.office_plug1_power`, `sensor.office_plug2_power` (numbers only as last resort)\n- ❌ `sensor.power_2`, `sensor.power_3`\n\n### Wizard Implications\nThe setup wizard should:\n1. **Ask about metric sensor naming pattern**: `location_device_metric` vs `device_location_metric`\n2. **Detect existing `_2`/`_3` suffixes** and flag them as candidates for renaming\n3. **Propose a `check` action** that finds unnamed/generic sensors and suggests better names\n4. **Include a policy for metric suffixes**: standardize on `_power`, `_energy`, `_voltage`, `_current`, `_temperature`, `_humidity`, etc.",
+          "addedAt": "2026-03-08T18:33:19.930Z"
+        },
+        {
+          "type": "comment",
+          "content": "## Design Principle: The Wizard Must Be a Teacher\n\nThe `/setup` wizard is NOT a dry Q&A form. It's a **guided, educational conversation** that:\n\n### 1. Shows Before It Asks\nBefore each question, show **concrete examples from the user's own system**:\n\n> \"I found you have 14 Shelly plugs. Right now they're named like:\n> - `sensor.shellyplug_s_abc123_power` \n> - `sensor.shellyplug_s_abc123_power_2`\n> \n> With a naming convention, these could become:\n> - `sensor.kitchen_fridge_power` (watts being drawn right now)\n> - `sensor.kitchen_fridge_energy` (total kWh consumed)\n> \n> The first tells you **instantaneous draw**, the second tracks **consumption over time** — that's why they're separate sensors.\"\n\n### 2. Explains the WHY\nDon't just say \"location-first is recommended\" — explain the consequence:\n\n> \"If you name entities location-first like `light.kitchen_ceiling`, all kitchen entities sort together in lists and are easy to find. If you go device-first like `light.ceiling_kitchen`, all ceiling lights group together instead. Most people prefer location-first because you usually think 'what's in the kitchen?' not 'where are all my ceiling lights?'\"\n\n### 3. Explains Metrics in Plain Language\nMany users don't know the difference between power and energy:\n\n> \"Your Shelly plug reports several measurements:\n> - **Power** (watts) — how much electricity it's using *right now*, like a speedometer\n> - **Energy** (kWh) — how much electricity it's used *in total*, like an odometer  \n> - **Voltage** (V) — the pressure of electricity from your wall outlet\n> - **Current** (A) — how much electricity is flowing through the wire\n> \n> Most people only care about **power** and **energy**. Want to hide voltage and current sensors by default?\"\n\n### 4. Uses the User's Actual Devices as Examples\nThe wizard should scan entities and build examples from what's actually installed — not generic hypotheticals. If they have Hue lights, use Hue lights in examples. If they have Shelly plugs, show Shelly plug examples.\n\n### 5. Proposes, Doesn't Demand\nEach step shows a proposed convention with a clear default and lets the user adjust:\n\n> \"Based on your setup, I'd suggest this naming pattern:\n> \n> `sensor.[area]_[device]_[metric]`\n> \n> Example: `sensor.kitchen_fridge_power`\n> \n> Does this work for you, or would you prefer a different pattern?\"\n\n### 6. Summarizes at the End\nShow the complete policy before saving, as a readable document — not YAML.",
+          "addedAt": "2026-03-08T18:37:16.009Z"
+        }
+      ],
+      "createdAt": "2026-03-08T16:40:40.731Z",
+      "updatedAt": "2026-03-08T18:59:06.366Z",
+      "autoValidation": {
+        "type": "human",
+        "strategy": "User confirms policies are loaded, injected into prompt, and respected by the AI during operations"
+      },
+      "questions": [],
+      "closeMessage": "Implemented and validated. User confirmed config path is correct.",
+      "validations": [
+        {
+          "criterion": "Allow users to define policies (naming conventions, organization preferences, etc.) that the AI follows when managing their Home Assistant. Policies are stored in `/homeassistant/pi-agent/policies.yaml`, loaded at startup, and injected into the system prompt.\n\n## Behavior\n\n### First-run detection\nWhen no policies file exists, the AI **proactively suggests** running `/setup` at session start (via `session_start` event message). This is a gentle suggestion, not blocking — the user can ignore it.\n\n### `/setup` wizard (via `ha_policies` tool `init` action)\nInteractive interview that proposes best-practice defaults based on HA community conventions. The wizard:\n\n1. **Scans existing entities** to detect current naming patterns (location-first vs device-first, separators, etc.)\n2. **Asks targeted questions** with smart defaults:\n   - Entity ID pattern: `domain.location_device` vs `domain.device_location` (default: location-first)\n   - Friendly name pattern: `[Area] [Device]` or `[Device] [Area]`\n   - Area/floor structure preference\n   - Label strategy (suggest common categories: energy, security, monitored)\n   - Automation naming: `[Location]: [Action]` prefix convention\n   - Voice assistant optimization (yes/no)\n3. **Shows proposed policies** for confirmation before saving\n4. Saves to `/homeassistant/pi-agent/policies.yaml`\n\n### Policy storage\n- Path: `/homeassistant/pi-agent/policies.yaml` (inside HA config dir, survives backups/restores)\n- Human-readable and user-editable\n- Loaded once at startup, injected into system prompt via `before_agent_start`\n\n### `ha_policies` tool actions\n- `list` — show all current policies\n- `get` — get a specific policy category\n- `set` — set/update a policy\n- `remove` — remove a policy\n- `init` — run the setup wizard (interactive)\n- `check` — validate current entities against policies, report violations\n\n## Key files\n- New: `tools/ha-policies.ts` — tool registration and dispatch\n- New: `lib/policies.ts` — load/save/validate policies, pattern detection\n- Modified: `index.ts` — load policies at startup, inject into system prompt, first-run suggestion",
+          "evidence": "User confirmed /homeassistant/pi-agent/policies.yaml path is correct. Implementation complete: lib/policies.ts, tools/ha-policies.ts, index.ts modifications, APPEND_SYSTEM.md /setup command, tool docs entry.",
+          "met": true
+        }
+      ],
+      "closedAt": "2026-03-08T18:44:53.179Z"
+    },
+    {
+      "id": "ekb99xsp",
+      "type": "bug",
+      "title": "Tool outputs don't render markdown and lack human-friendly formatting",
+      "description": "## Problem\n\nTwo related issues across all ~35 HA tools:\n\n### 1. No markdown rendering in TUI ✅ DONE\nAll tools now have `renderResult` and `renderCall` using shared helpers in `lib/format.ts`.\n\n### 2. Output quality — raw JSON dumps and silent responses\nMany tools still return raw `JSON.stringify` dumps or empty strings instead of human-readable output. Known offenders from audit:\n\n**Raw JSON dumps (no formatting):**\n- `ha-entities.ts:334` — regenerate-ids returns raw JSON\n- `ha-graph.ts:293` — export returns raw JSON\n- `ha-scripts.ts:121,237` — get and trace return raw JSON\n- `ha-scenes.ts:95` — get returns raw JSON\n- `ha-helpers.ts:152,165,178` — list/get return raw JSON\n- `ha-areas.ts:208` — get returns raw JSON\n- `ha-devices.ts:410` — get returns raw JSON\n- `ha-policies.ts:139` — get returns raw JSON\n- `ha-automations/crud.ts:136` — get returns raw JSON\n- `ha-automations/traces.ts:53` — trace returns raw JSON\n- `ha-automations/builder.ts:137` — show dumps JSON\n- `ha-dashboards/views.ts:27` — get-view dumps raw JSON\n\n**Empty/silent output:**\n- `ha-events.ts:30` — returns empty string when no data\n\n## Closure Conditions\n1. No tool returns raw `JSON.stringify` as user-facing output — all must be formatted as readable markdown (tables, lists, key-value pairs)\n2. No tool returns empty string — always return a meaningful message (e.g., \"No events captured\" instead of \"\")\n3. User validates by calling several of the fixed tools and confirming the output looks good",
+      "status": "in-progress",
+      "linkedIssueIds": [
+        "k4ww3xmm"
+      ],
+      "questions": [],
+      "research": [
+        {
+          "type": "comment",
+          "content": "## Implementation Complete\n\n### What was done:\n1. **Added shared rendering helpers** to `lib/format.ts`:\n   - `renderMarkdownResult(result)` — extracts text content from tool result and renders as `Markdown` widget using `getMarkdownTheme()`\n   - `renderToolCall(toolLabel, args, theme)` — shows styled \"ToolName action entity_id\" display during execution\n\n2. **Wired into all 34 HA tools** (`ha-*.ts`):\n   - Each tool now has `renderCall` using `renderToolCall` with its label\n   - Each tool now has `renderResult` using `renderMarkdownResult`\n   - Import added/extended in each file (existing `format.js` imports were extended, new imports added where needed)\n\n3. **Questionnaire tool** already had custom rendering — left untouched.\n\n### Files changed:\n- `lib/format.ts` — added 2 new exported functions + imports for Markdown/Text/getMarkdownTheme\n- All 34 `tools/ha-*.ts` files — added renderCall, renderResult, and imports",
+          "addedAt": "2026-03-08T19:44:39.537Z"
+        }
+      ],
+      "createdAt": "2026-03-08T18:59:02.368Z",
+      "updatedAt": "2026-03-08T19:51:37.651Z",
+      "autoValidation": {
+        "type": "human",
+        "strategy": "User confirms tool outputs render as formatted markdown and all tools produce meaningful human-readable feedback"
+      },
+      "validations": [
+        {
+          "criterion": "## Problem\n\nTwo related issues across all ~35 HA tools:\n\n### 1. No markdown rendering in TUI\nAll tools return markdown-formatted text (headings, tables, bold, bullets) but **none** define `renderResult`, so the TUI shows raw markdown characters instead of formatted output. Only the `questionnaire` tool has proper rendering.\n\n### 2. Inconsistent and unhelpful output\nMany tools produce output that is:\n- **Raw JSON** dumps instead of human-readable summaries\n- **Empty or silent** — tools run with no visible feedback, leaving the user wondering what happened\n- **Inconsistent** — some tools format nicely, others dump data structures\n\n**Every tool call should produce meaningful, human-readable output** that tells the user what happened, what changed, or what was found. No silent executions, no raw JSON.\n\n## Fix\n\n### Shared markdown renderer\nCreate a shared `renderMarkdownResult` helper in `lib/format.ts` using `Markdown` from `@mariozechner/pi-tui` with `getMarkdownTheme()`. Add `renderResult` (and optionally `renderCall`) to all tool registrations.\n\n### Output quality audit\nReview every tool's `execute` output and ensure:\n1. **Always produces output** — even simple confirmations like \"✅ Done: renamed entity X to Y\"\n2. **Human-readable** — no raw JSON, no data dumps. Format as readable text/tables/lists\n3. **Consistent style** — aligned formatting across all tools (success ✅, warnings ⚠️, errors ❌, info headers)\n4. **Contextual** — shows what was done, what changed, counts, summaries\n\n### Scope\nAll tools in `tools/` need:\n- `renderResult` using the shared markdown helper\n- Output text audit — ensure every action path returns meaningful human-readable text\n- `renderCall` for compact display of what the tool is doing while it runs",
+          "evidence": "User confirmed \"they look good so they are approved\". Tool calls (ha_entities, ha_areas, ha_automations) executed successfully with markdown rendering visible in the TUI. All 34 ha-*.ts tools have renderCall and renderResult wired up.",
+          "met": true
+        }
+      ]
     }
   ],
   "categories": [
