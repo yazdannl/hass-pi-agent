@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.2.0](https://github.com/yazdannl/hass-pi-agent/compare/v1.1.0...v1.2.0) (2026-12-04)
+
+
+### Features
+
+* **providers:** add custom and OAuth provider setup ([f285f7a](https://github.com/yazdannl/hass-pi-agent/commit/f285f7ae4b58d54da51c8336a96c3adef54341f0))
+* **providers:** add custom and OAuth provider setup ([e6cd33f](https://github.com/yazdannl/hass-pi-agent/commit/e6cd33f4cc62ddebac975ddc1197d1b1b47ba1eb))
+
+
+### Bug Fixes
+
+* **addon:** use fork images and support branch builds ([0d1e174](https://github.com/yazdannl/hass-pi-agent/commit/0d1e174bdf4941694efd326cb4c3809a01b97778))
+* **addon:** use fork images and support branch builds ([5d95c3f](https://github.com/yazdannl/hass-pi-agent/commit/5d95c3fba00235f35db83af24b80c893688db000))
+
 ## [1.1.0](https://github.com/dkmaker/hass-pi-agent/compare/v1.0.1...v1.1.0) (2026-09-13)
 
 
