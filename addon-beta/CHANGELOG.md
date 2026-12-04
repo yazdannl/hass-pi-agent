@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.0](https://github.com/yazdannl/hass-pi-agent/compare/v1.1.0-beta.10...v1.1.0) (2026-12-04)
+
+
+### Chores
+
+* **beta:** sync tile to 1.1.0-beta.10 [skip ci] ([a9a61e2](https://github.com/yazdannl/hass-pi-agent/commit/a9a61e264d9583dce8850b2e1094e502fc45618a))
+* **main:** release 1.1.0 ([48b2109](https://github.com/yazdannl/hass-pi-agent/commit/48b2109247b4e21ff9438681e19238a51f2a5f59))
+* **main:** release 1.1.0 ([9934324](https://github.com/yazdannl/hass-pi-agent/commit/99343248036eb7b27d08bb96a524632bcf4853bd))
+* release 1.1.0 ([e384557](https://github.com/yazdannl/hass-pi-agent/commit/e384557ed4edc45d58a10eec53f68e47e6c3e1b9))
+
 ## [1.1.0-beta.10](https://github.com/dkmaker/hass-pi-agent/compare/v1.1.0-beta.9...v1.1.0-beta.10) (2026-09-13)
 
 
